@@ -49,11 +49,13 @@ The toolbar is split up into 5 sections.
 Always available.
 * **Click + Drag** to Pan
 * **Mouse Wheel** to zoom in/out
-* **Mouse 4 / Alt + Left** to jump back to a previous level or warp (works like browser history)
-* **Mouse 5 / Alt + Right** to jump forward after a jump back (works like browser history)
 * **Ctrl + C/X/V/D** to Copy / Cut / Paste / Duplicate
 * **Ctrl + Z / Ctrl + Shift + Z** to Undo / Redo
-* **Double Click and Exit** to jump to its destination
+* **Double Click an Exit** to jump to its destination
+* **Mouse 4 / Alt + Left** to jump back to a previous level or warp (works like browser history)
+* **Mouse 5 / Alt + Right** to jump forward after a jump back (works like browser history)
+* **Arrow Keys** to move an object/sprite
+* **Shift + Arrow Keys** to resize an object/sprite
 
 From left to right on the toolbar.
 
