@@ -1,4 +1,4 @@
 ### Shiny Egg
 
 - [[First Time Setup]]
-- [[Shiny Egg Basics Guide]]
+- [[Shiny Egg Getting Started Guide]]
