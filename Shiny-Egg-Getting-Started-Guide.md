@@ -2,7 +2,7 @@
 If this is your first time using Shiny Egg, make sure to read [[First Time Setup]] before you continue.
 ## How Shiny Egg Works
 
-**Important!** Shiny Egg does not work the way most ROM hacking tools do. It does not edit a ROM file in place. Instead, it keeps changes you make as **overlays** that it stores separately for each project. Then, when you want to test/build/export the project, it combines your overlay files with the base ROM's files and compiles them together using `asar.exe` **from source**. Under the hood, Shiny Egg uses a modified version of github.com/Yoshifanatic1/SNES-ROM-Framework and https://github.com/Yoshifanatic1/Yoshi-s-Island-Disassembly.
+**Important!** Shiny Egg does not work the way most ROM hacking tools do. It does not edit a ROM file in place. Instead, it keeps changes you make as **overlays** that it stores separately for each project. Then, when you want to test/build/export the project, it combines your overlay files with the base ROM's files and compiles them together using `asar.exe` **from source**. Under the hood, Shiny Egg uses a modified version of https://github.com/Yoshifanatic1/SNES-ROM-Framework and https://github.com/Yoshifanatic1/Yoshi-s-Island-Disassembly.
 
 This means that all of the game's assets, level data, and ASMs are editable and kept separate. You can see all of the files you've changed in the overlays folder of your project. This makes it much less likely that you'll accidentally write over your changes or corrupt your ROM. It also has a number of benefits, including more control over ROM layout and ASM patches that have access to symbols that don't break when things shift around.
 
