@@ -1,0 +1,1 @@
+Hope page for the Shiny Egg wiki.
