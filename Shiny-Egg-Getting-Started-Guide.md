@@ -67,11 +67,15 @@ From left to right on the toolbar.
 
 **Set Test Level Spawn (Middle Click / T)** - Place a test level spawn position. When **Test Level** is clicked, the editor will use BizHawk's Lua interface to load the current level and spawn Yoshi at the specified position, overriding the default level spawn. Middle Click on the spawn point to remove it.
 
+![guide-toolbar](https://raw.githubusercontent.com/wiki/YoriKv/shiny-egg/images/guide-toolbar.png)
+
 ### 2 - Level Canvas Colors
 
 **BG Color** - The color of the flat color background visible when out of bounds and when the background gradient visual is turned off.
 
 **Grid Color** - The color and alpha of the grid lines draw on top of the level canvas.
+
+![guide-toolbar](https://raw.githubusercontent.com/wiki/YoriKv/shiny-egg/images/guide-toolbar.png)
 
 ### 3 - Show/Hide Layers
 
@@ -88,6 +92,8 @@ Bottom Row - From left to right. Show/hide outlines. Enables and disables intera
 * Show/Hide Exits
 * Show/Hide Collision Visuals - A color overlay showing actual collision shapes and some collision metadata.
 * Show Screen Grid / Show Tile Grid / Hide Grid
+
+![guide-toolbar](https://raw.githubusercontent.com/wiki/YoriKv/shiny-egg/images/guide-toolbar.png)
 
 ### 4 - Navigation and Bizhawk Emulator Controls
 
@@ -113,6 +119,8 @@ Once located, the Launch and Test Level buttons appear.
 - EGGS - Spawn with this many eggs.
 - KEYS - Spawn with this many keys.
 - Max 6 items.
+
+![guide-toolbar](https://raw.githubusercontent.com/wiki/YoriKv/shiny-egg/images/guide-toolbar.png)
 
 ### 5 - Panel Buttons
 
