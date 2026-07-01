@@ -1,1 +1,8 @@
-Hope page for the Shiny Egg wiki.
+# Shiny Egg
+
+A Yoshi's Island (SNES) level editor. This wiki is the usage tutorial.
+
+## Contents
+
+- [[First Time Setup]]
+- [[Shiny Egg Basics Guide]]
