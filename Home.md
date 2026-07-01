@@ -5,4 +5,4 @@ A Yoshi's Island (SNES) level editor.
 ## Contents
 
 - [[First Time Setup]]
-- [[Shiny Egg Basics Guide]]
+- [[Shiny Egg Getting Started Guide]]
