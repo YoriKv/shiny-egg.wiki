@@ -94,6 +94,7 @@ Top Row - From left to right. Show/hide rendered visual. Keyboard Shortcut: Shif
 
 Bottom Row - From left to right. Toggle outline visibility and enable/disable editing of specific layers. Keyboard Shortcut: 1/2/3/4/5
 * Show Detailed Sprite Outlines / Show Basic Sprite Outlines / Disable Sprite Editing
+	* If you're used to Lunar Magic or Golden Egg, show basic sprite outlines should be the most familiar.
 * Show Detailed Object Outlines / Show Basic Object Outlines / Disable Object Editing
 	* Objects are standard and extended objects on BG1, the level's tiles and decorations.
 * Show/Hide Exits
