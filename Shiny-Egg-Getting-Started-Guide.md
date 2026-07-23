@@ -166,7 +166,7 @@ The editing canvas and render of the currently loaded level. Previews changes li
 **2 - Camera Controls**
 * **Render Only** - Space - Toggles render only mode which temporarily disables all overlay visuals like outlines and other informational markers. Helpful for quickly previewing the level layout without additional visual noise.
 * **Camera Preview** - Shift+Space - Previews the way the camera looks in game. Including BG2/3/gradient parallax. Options for masking, zoom, and snapping the camera.
-* * **Reset View**
+* **Reset View**
 **3 - Current level statistics**
 **4 - Cursor x/y/screen position**
 
