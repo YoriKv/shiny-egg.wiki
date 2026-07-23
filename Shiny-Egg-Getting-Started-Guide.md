@@ -163,11 +163,14 @@ The editing canvas and render of the currently loaded level. Previews changes li
 ![guide-canvas](https://raw.githubusercontent.com/wiki/YoriKv/shiny-egg/images/guide-canvas.png)
 
 **1 - Minimap**. Click/drag to pan. Click on the header to minimize.
+
 **2 - Camera Controls**
 * **Render Only** - Space - Toggles render only mode which temporarily disables all overlay visuals like outlines and other informational markers. Helpful for quickly previewing the level layout without additional visual noise.
 * **Camera Preview** - Shift+Space - Previews the way the camera looks in game. Including BG2/3/gradient parallax. Options for masking, zoom, and snapping the camera.
 * **Reset View**
+
 **3 - Current level statistics**
+
 **4 - Cursor x/y/screen position**
 
 ## Advanced
